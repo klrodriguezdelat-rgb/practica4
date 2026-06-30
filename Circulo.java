@@ -13,9 +13,12 @@ import java.awt.Graphics;
  *
  * @author Karla
  */
+// Esta es una clase que encapsula las propiedades de un círculo
+// Curso Dev-Ops Junio 2026
+// Jose Luis Mota
 public class Circulo extends Figura implements IDibujable, IColoreable{
     //Atributos
-    private int radio;
+    private double radio;
     
     //Constructores
     //Default
@@ -25,7 +28,7 @@ public class Circulo extends Figura implements IDibujable, IColoreable{
     }
     
     //Parametrizado
-    public Circulo(int radio, int x, int y, Color colorBase){
+    public Circulo(double radio, int x, int y, Color colorBase){
         super(x, y, colorBase);
         this.radio = radio;        
     }
